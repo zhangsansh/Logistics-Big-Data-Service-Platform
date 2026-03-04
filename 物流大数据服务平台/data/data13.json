@@ -1,0 +1,116 @@
+{
+    "visualMap": {
+        "show": false,
+        "min": 0,
+        "max": 100,
+        "left": "left",
+        "top": "bottom",
+        "text": ["高", "低"],
+        "calculable": true,
+        "inRange": {
+            "color": ["yellow", "lightskyblue", "orangered"]
+        }
+    },
+    "series": [
+        {
+            "type": "map",
+            "mapType": "henan",
+            "roam": true,
+            "label": {
+                "normal": {
+                    "show": true
+                },
+                "emphasis": {
+                    "textStyle": {
+                        "color": "#fff"
+                    }
+                }
+            },
+            "itemStyle": {
+                "normal": {
+                    "borderColor": "#389BB7",
+                    "areaColor": "#fff"
+                },
+                "emphasis": {
+                    "areaColor": "#389BB7",
+                    "borderWidth": 0
+                }
+            },
+            "animation": false,
+            "data": [
+                {
+                    "name": "郑州市",
+                    "value": 120
+                },
+                {
+                    "name": "开封市",
+                    "value": 90
+                },
+                {
+                    "name": "洛阳市",
+                    "value": 105
+                },
+                {
+                    "name": "平顶山市",
+                    "value": 85
+                },
+                {
+                    "name": "安阳市",
+                    "value": 92
+                },
+                {
+                    "name": "鹤壁市",
+                    "value": 60
+                },
+                {
+                    "name": "新乡市",
+                    "value": 98
+                },
+                {
+                    "name": "焦作市",
+                    "value": 88
+                },
+                {
+                    "name": "濮阳市",
+                    "value": 75
+                },
+                {
+                    "name": "许昌市",
+                    "value": 82
+                },
+                {
+                    "name": "漯河市",
+                    "value": 68
+                },
+                {
+                    "name": "三门峡市",
+                    "value": 55
+                },
+                {
+                    "name": "南阳市",
+                    "value": 110
+                },
+                {
+                    "name": "商丘市",
+                    "value": 95
+                },
+                {
+                    "name": "信阳市",
+                    "value": 70
+                },
+                {
+                    "name": "周口市",
+                    "value": 80
+                },
+                {
+                    "name": "驻马店市",
+                    "value": 78
+                },
+                {
+                    "name": "济源市",
+                    "value": 40
+                }
+            ]
+        }
+    ]
+}

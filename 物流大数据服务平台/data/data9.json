@@ -1,0 +1,112 @@
+{
+    "legendData": ["铁路营业里程", "公路里程", "等级公路里程", "高速等级公路里程", "一级等级公路里程", "二级等级公路里程", "等外公路公路里程"],
+    "xAxisName": "万公里",
+    "yAxisData": ["2020年", "2021年", "2022年", "2023年", "2024年"],
+    "seriesData": [
+        {
+            "name": "铁路营业里程",
+            "type": "pictorialBar",
+            "symbol": "rect",
+            "symbolSize": [10, 20],
+            "symbolOffset": [-5, 0],
+            "symbolPosition": "end",
+            "data": [
+                { "value": 0.56, "name": "2020年" },
+                { "value": 0.63, "name": "2021年" },
+                { "value": 0.63, "name": "2022年" },
+                { "value": 0.70, "name": "2023年" },
+                { "value": 0.70, "name": "2024年" }
+            ]
+        },
+        {
+            "name": "公路里程",
+            "type": "pictorialBar",
+            "symbol": "rect",
+            "symbolSize": [10, 20],
+            "symbolOffset": [-5, 0],
+            "symbolPosition": "end",
+            "data": [
+                { "value": 16.30, "name": "2020年" },
+                { "value": 17.45, "name": "2021年" },
+                { "value": 17.92, "name": "2022年" },
+                { "value": 18.46, "name": "2023年" },
+                { "value": 18.84, "name": "2024年" }
+            ]
+        },
+        {
+            "name": "等级公路里程",
+            "type": "pictorialBar",
+            "symbol": "rect",
+            "symbolSize": [10, 20],
+            "symbolOffset": [-5, 0],
+            "symbolPosition": "end",
+            "data": [
+                { "value": 15.54, "name": "2020年" },
+                { "value": 16.77, "name": "2021年" },
+                { "value": 17.29, "name": "2022年" },
+                { "value": 17.86, "name": "2023年" },
+                { "value": 18.26, "name": "2024年" }
+            ]
+        },
+        {
+            "name": "高速等级公路里程",
+            "type": "pictorialBar",
+            "symbol": "rect",
+            "symbolSize": [10, 20],
+            "symbolOffset": [-5, 0],
+            "symbolPosition": "end",
+            "data": [
+                { "value": 0.51, "name": "2020年" },
+                { "value": 0.56, "name": "2021年" },
+                { "value": 0.59, "name": "2022年" },
+                { "value": 0.63, "name": "2023年" },
+                { "value": 0.65, "name": "2024年" }
+            ]
+        },
+        {
+            "name": "一级等级公路里程",
+            "type": "pictorialBar",
+            "symbol": "rect",
+            "symbolSize": [10, 20],
+            "symbolOffset": [-5, 0],
+            "symbolPosition": "end",
+            "data": [
+                { "value": 0.47, "name": "2020年" },
+                { "value": 0.48, "name": "2021年" },
+                { "value": 0.51, "name": "2022年" },
+                { "value": 0.54, "name": "2023年" },
+                { "value": 0.56, "name": "2024年" }
+            ]
+        },
+        {
+            "name": "二级等级公路里程",
+            "type": "pictorialBar",
+            "symbol": "rect",
+            "symbolSize": [10, 20],
+            "symbolOffset": [-5, 0],
+            "symbolPosition": "end",
+            "data": [
+                { "value": 1.76, "name": "2020年" },
+                { "value": 1.85, "name": "2021年" },
+                { "value": 1.93, "name": "2022年" },
+                { "value": 1.97, "name": "2023年" },
+                { "value": 1.99, "name": "2024年" }
+            ]
+        },
+        {
+            "name": "等外公路公路里程",
+            "type": "pictorialBar",
+            "symbol": "rect",
+            "symbolSize": [10, 20],
+            "symbolOffset": [-5, 0],
+            "symbolPosition": "end",
+            "data": [
+                { "value": 0.76, "name": "2020年" },
+                { "value": 0.68, "name": "2021年" },
+                { "value": 0.63, "name": "2022年" },
+                { "value": 0.60, "name": "2023年" },
+                { "value": 0.58, "name": "2024年" }
+            ]
+        }
+    ]
+}

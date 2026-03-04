@@ -1,0 +1,78 @@
+{
+    "legendData": ["铁路货物周转量", "国家铁路货物周转量", "地方铁路货物周转量", "合资铁路货物周转量", "公路货物周转量", "水运货物周转量"],
+    "xAxisData": ["2020年", "2021年", "2022年", "2023年", "2024年"],
+    "seriesData": [
+        {
+            "name": "铁路货物周转量",
+            "type": "scatter",
+            "data": [
+                { "value": [0, 3961.88, 50], "name": "2020年" },
+                { "value": [1, 4233.63, 60], "name": "2021年" },
+                { "value": [2, 4183.14, 55], "name": "2022年" },
+                { "value": [3, 3633.01, 45], "name": "2023年" },
+                { "value": [4, 3704.47, 50], "name": "2024年" }
+            ],
+            "symbolSize": "function (data) { return Math.sqrt(data[2]) * 5; }"
+        },
+        {
+            "name": "国家铁路货物周转量",
+            "type": "scatter",
+            "data": [
+                { "value": [0, 3374.76, 40], "name": "2020年" },
+                { "value": [1, 3364.76, 40], "name": "2021年" },
+                { "value": [2, 3274.76, 35], "name": "2022年" },
+                { "value": [3, 3371.82, 40], "name": "2023年" },
+                { "value": [4, 3259.87, 35], "name": "2024年" }
+            ],
+            "symbolSize": "function (data) { return Math.sqrt(data[2]) * 5; }"
+        },
+        {
+            "name": "地方铁路货物周转量",
+            "type": "scatter",
+            "data": [
+                { "value": [0, 14.77, 10], "name": "2020年" },
+                { "value": [1, 15.17, 10], "name": "2021年" },
+                { "value": [2, 13.17, 8], "name": "2022年" },
+                { "value": [3, 14.56, 9], "name": "2023年" },
+                { "value": [4, 15.84, 10], "name": "2024年" }
+            ],
+            "symbolSize": "function (data) { return Math.sqrt(data[2]) * 5; }"
+        },
+        {
+            "name": "合资铁路货物周转量",
+            "type": "scatter",
+            "data": [
+                { "value": [0, 686.17, 25], "name": "2020年" },
+                { "value": [1, 847.26, 30], "name": "2021年" },
+                { "value": [2, 895.22, 30], "name": "2022年" },
+                { "value": [3, 865.28, 28], "name": "2023年" },
+                { "value": [4, 886.72, 30], "name": "2024年" }
+            ],
+            "symbolSize": "function (data) { return Math.sqrt(data[2]) * 5; }"
+        },
+        {
+            "name": "公路货物周转量",
+            "type": "scatter",
+            "data": [
+                { "value": [0, 6133.47, 70], "name": "2020年" },
+                { "value": [1, 6577.89, 75], "name": "2021年" },
+                { "value": [2, 7019.56, 80], "name": "2022年" },
+                { "value": [3, 6821.48, 75], "name": "2023年" },
+                { "value": [4, 7294.59, 80], "name": "2024年" }
+            ],
+            "symbolSize": "function (data) { return Math.sqrt(data[2]) * 5; }"
+        },
+        {
+            "name": "水运货物周转量",
+            "type": "scatter",
+            "data": [
+                { "value": [0, 509.60, 20], "name": "2020年" },
+                { "value": [1, 862.54, 30], "name": "2021年" },
+                { "value": [2, 1481.77, 40], "name": "2022年" },
+                { "value": [3, 1552.79, 40], "name": "2023年" },
+                { "value": [4, 1333.62, 35], "name": "2024年" }
+            ],
+            "symbolSize": "function (data) { return Math.sqrt(data[2]) * 5; }"
+        }
+    ]
+}

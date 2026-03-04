@@ -1,0 +1,263 @@
+[
+    {
+        "value": 2054.58,
+        "name": "郑州",
+        "itemStyle": {
+            "normal": {
+                "color": "#f845f1"
+            }
+        }
+    },
+    {
+        "value": 1100.58,
+        "name": "开封",
+        "itemStyle": {
+            "normal": {
+                "color": "#ad46f3"
+            }
+        }
+    },
+    {
+        "value": 1905.58,
+        "name": "洛阳",
+        "itemStyle": {
+            "normal": {
+                "color": "#5045f6"
+            }
+        }
+    },
+    {
+        "value": 1300.58,
+        "name": "平顶山",
+        "itemStyle": {
+            "normal": {
+                "color": "#4777f5"
+            }
+        }
+    },
+    {
+        "value": 1400.58,
+        "name": "安阳",
+        "itemStyle": {
+            "normal": {
+                "color": "#44aff0"
+            }
+        }
+    },
+    {
+        "value": 1500.58,
+        "name": "鹤壁",
+        "itemStyle": {
+            "normal": {
+                "color": "#45dbf7"
+            }
+        }
+    },
+    {
+        "value": 1500.58,
+        "name": "新乡",
+        "itemStyle": {
+            "normal": {
+                "color": "#f6d54a"
+            }
+        }
+    },
+    {
+        "value": 1600.58,
+        "name": "焦作",
+        "itemStyle": {
+            "normal": {
+                "color": "#f69846"
+            }
+        }
+    },
+    {
+        "value": 1800,
+        "name": "濮阳",
+        "itemStyle": {
+            "normal": {
+                "color": "#ff4343"
+            }
+        }
+    },
+    {
+        "value": 1300,
+        "name": "许昌",
+        "itemStyle": {
+            "normal": {
+                "color": "#58f646"
+            }
+        },
+        "label": {
+            "show": false
+        },
+        "labelLine": {
+            "show": false
+        }
+    },
+    {
+        "value": 1250,
+        "name": "漯河",
+        "itemStyle": {
+            "normal": {
+                "color": "#466ff6"
+            }
+        },
+        "label": {
+            "show": false
+        },
+        "labelLine": {
+            "show": false
+        }
+    },
+    {
+        "value": 1532,
+        "name": "三门峡",
+        "itemStyle": {
+            "normal": {
+                "color": "#7846f6"
+            }
+        },
+        "label": {
+            "show": false
+        },
+        "labelLine": {
+            "show": false
+        }
+    },
+    {
+        "value": 1856,
+        "name": "南阳",
+        "itemStyle": {
+            "normal": {
+                "color": "#46f6e1"
+            }
+        },
+        "label": {
+            "show": false
+        },
+        "labelLine": {
+            "show": false
+        }
+    },
+    {
+        "value": 1482,
+        "name": "商丘",
+        "itemStyle": {
+            "normal": {
+                "color": "#b0f646"
+            }
+        },
+        "label": {
+            "show": false
+        },
+        "labelLine": {
+            "show": false
+        }
+    },
+    {
+        "value": 1584,
+        "name": "信阳",
+        "itemStyle": {
+            "normal": {
+                "color": "#8146f6"
+            }
+        },
+        "label": {
+            "show": false
+        },
+        "labelLine": {
+            "show": false
+        }
+    },
+    {
+        "value": 1514,
+        "name": "周口",
+        "itemStyle": {
+            "normal": {
+                "color": "#f68446"
+            }
+        },
+        "label": {
+            "show": false
+        },
+        "labelLine": {
+            "show": false
+        }
+    },
+    {
+        "value": 1256,
+        "name": "驻马店",
+        "itemStyle": {
+            "normal": {
+                "color": "#f66046"
+            }
+        },
+        "label": {
+            "show": false
+        },
+        "labelLine": {
+            "show": false
+        }
+    },
+    {
+        "value": 856,
+        "name": "济源",
+        "itemStyle": {
+            "normal": {
+                "color": "#f6467b"
+            }
+        },
+        "label": {
+            "show": false
+        },
+        "labelLine": {
+            "show": false
+        }
+    },
+    {
+        "value": 0,
+        "name": "",
+        "itemStyle": {
+            "normal": {
+                "color": "transparent"
+            }
+        },
+        "label": {
+            "show": false
+        },
+        "labelLine": {
+            "show": false
+        }
+    },
+    {
+        "value": 0,
+        "name": "",
+        "itemStyle": {
+            "normal": {
+                "color": "transparent"
+            }
+        },
+        "label": {
+            "show": false
+        },
+        "labelLine": {
+            "show": false
+        }
+    },
+    {
+        "value": 0,
+        "name": "",
+        "itemStyle": {
+            "normal": {
+                "color": "transparent"
+            }
+        },
+        "label": {
+            "show": false
+        },
+        "labelLine": {
+            "show": false
+        }
+    }
+]

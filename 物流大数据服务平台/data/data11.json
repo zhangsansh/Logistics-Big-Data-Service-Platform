@@ -1,0 +1,334 @@
+{
+    "tooltip": {
+        "trigger": "item",
+        "formatter": "{a} <br/>{b}: {c} ({d}%)"
+    },
+    "legend": {
+        "x": "left",
+        "top": "2%",
+        "left": "1%",
+        "textStyle": {
+            "color": "#fff"
+        },
+        "data": [
+            "公路营运载客",
+            "公路营运载货"
+        ]
+    },
+    "color": [
+        "#FF4949",
+        "#FFA74D",
+        "#4BF0FF",
+        "#44AFF0",
+        "#4E82FF",
+        "#584BFF",
+        "#BE4DFF",
+        "#F845F1"
+    ],
+    "seriesData": [
+        {
+            "name": "公路营运",
+            "type": "pie",
+            "selectedMode": "single",
+            "radius": [0, "15%"],
+            "center": ["28%", "28%"],
+            "startAngle": 180,
+            "endAngle": 360,
+            "label": {
+                "normal": {
+                    "position": "inner"
+                }
+            },
+            "labelLine": {
+                "normal": {
+                    "show": false
+                }
+            },
+            "data": [
+                {
+                    "value": 145.18,
+                    "name": "2024年公路营运拥有量(145.18万辆)"
+                }
+            ]
+        },
+        {
+            "name": "汽车拥有量(万辆)",
+            "type": "pie",
+            "radius": ["20%", "30%"],
+            "center": ["28%", "28%"],
+            "startAngle": 180,
+            "endAngle": 360,
+            "label": {
+                "normal": {
+                    "formatter": "{a|{a}}{abg|}\n{hr|}\n  {b|{b}：}{c}  {per|{d}%}  ",
+                    "backgroundColor": "#eee",
+                    "borderColor": "#aaa",
+                    "borderWidth": 1,
+                    "borderRadius": 4,
+                    "position": "outside",
+                    "rich": {
+                        "a": {
+                            "color": "#999",
+                            "lineHeight": 22,
+                            "align": "center"
+                        },
+                        "hr": {
+                            "borderColor": "#aaa",
+                            "width": "100%",
+                            "borderWidth": 0.5,
+                            "height": 0
+                        },
+                        "b": {
+                            "fontSize": 16,
+                            "lineHeight": 33
+                        },
+                        "per": {
+                            "color": "#eee",
+                            "backgroundColor": "#334455",
+                            "padding": [2, 4],
+                            "borderRadius": 2
+                        }
+                    }
+                }
+            },
+            "data": [
+                {
+                    "value": 142.65,
+                    "name": "公路营运载客"
+                },
+                {
+                    "value": 2.53,
+                    "name": "公路营运载货"
+                }
+            ]
+        },
+        {
+            "name": "公路营运",
+            "type": "pie",
+            "selectedMode": "single",
+            "radius": [0, "15%"],
+            "center": ["70%", "28%"],
+            "startAngle": 180,
+            "endAngle": 360,
+            "label": {
+                "normal": {
+                    "position": "inner"
+                }
+            },
+            "labelLine": {
+                "normal": {
+                    "show": false
+                }
+            },
+            "data": [
+                {
+                    "value": 142.47,
+                    "name": "2023年公路营运拥有量(142.47万辆)"
+                }
+            ]
+        },
+        {
+            "name": "汽车拥有量(万辆)",
+            "type": "pie",
+            "radius": ["20%", "30%"],
+            "center": ["70%", "28%"],
+            "startAngle": 180,
+            "endAngle": 360,
+            "label": {
+                "normal": {
+                    "formatter": "{a|{a}}{abg|}\n{hr|}\n  {b|{b}：}{c}  {per|{d}%}  ",
+                    "backgroundColor": "#eee",
+                    "borderColor": "#aaa",
+                    "borderWidth": 1,
+                    "borderRadius": 4,
+                    "position": "outside",
+                    "rich": {
+                        "a": {
+                            "color": "#999",
+                            "lineHeight": 22,
+                            "align": "center"
+                        },
+                        "hr": {
+                            "borderColor": "#aaa",
+                            "width": "100%",
+                            "borderWidth": 0.5,
+                            "height": 0
+                        },
+                        "b": {
+                            "fontSize": 16,
+                            "lineHeight": 33
+                        },
+                        "per": {
+                            "color": "#eee",
+                            "backgroundColor": "#334455",
+                            "padding": [2, 4],
+                            "borderRadius": 2
+                        }
+                    }
+                }
+            },
+            "data": [
+                {
+                    "value": 139.95,
+                    "name": "公路营运载客"
+                },
+                {
+                    "value": 2.52,
+                    "name": "公路营运载货"
+                }
+            ]
+        },
+        {
+            "name": "公路营运",
+            "type": "pie",
+            "selectedMode": "single",
+            "radius": [0, "15%"],
+            "center": ["28%", "70%"],
+            "startAngle": 180,
+            "endAngle": 360,
+            "label": {
+                "normal": {
+                    "position": "inner"
+                }
+            },
+            "labelLine": {
+                "normal": {
+                    "show": false
+                }
+            },
+            "data": [
+                {
+                    "value": 140.61,
+                    "name": "2022年公路营运拥有量(140.61万辆)"
+                }
+            ]
+        },
+        {
+            "name": "汽车拥有量(万辆)",
+            "type": "pie",
+            "radius": ["20%", "30%"],
+            "center": ["28%", "70%"],
+            "startAngle": 180,
+            "endAngle": 360,
+            "label": {
+                "normal": {
+                    "formatter": "{a|{a}}{abg|}\n{hr|}\n  {b|{b}：}{c}  {per|{d}%}  ",
+                    "backgroundColor": "#eee",
+                    "borderColor": "#aaa",
+                    "borderWidth": 1,
+                    "borderRadius": 4,
+                    "position": "outside",
+                    "rich": {
+                        "a": {
+                            "color": "#999",
+                            "lineHeight": 22,
+                            "align": "center"
+                        },
+                        "hr": {
+                            "borderColor": "#aaa",
+                            "width": "100%",
+                            "borderWidth": 0.5,
+                            "height": 0
+                        },
+                        "b": {
+                            "fontSize": 16,
+                            "lineHeight": 33
+                        },
+                        "per": {
+                            "color": "#eee",
+                            "backgroundColor": "#334455",
+                            "padding": [2, 4],
+                            "borderRadius": 2
+                        }
+                    }
+                }
+            },
+            "data": [
+                {
+                    "value": 137.96,
+                    "name": "公路营运载客"
+                },
+                {
+                    "value": 2.65,
+                    "name": "公路营运载货"
+                }
+            ]
+        },
+        {
+            "name": "公路营运",
+            "type": "pie",
+            "selectedMode": "single",
+            "radius": [0, "15%"],
+            "center": ["70%", "70%"],
+            "startAngle": 180,
+            "endAngle": 360,
+            "label": {
+                "normal": {
+                    "position": "inner"
+                }
+            },
+            "labelLine": {
+                "normal": {
+                    "show": false
+                }
+            },
+            "data": [
+                {
+                    "value": 134.45,
+                    "name": "2021年公路营运拥有量(134.45万辆)"
+                }
+            ]
+        },
+        {
+            "name": "汽车拥有量(万辆)",
+            "type": "pie",
+            "radius": ["20%", "30%"],
+            "center": ["70%", "70%"],
+            "startAngle": 180,
+            "endAngle": 360,
+            "label": {
+                "normal": {
+                    "formatter": "{a|{a}}{abg|}\n{hr|}\n  {b|{b}：}{c}  {per|{d}%}  ",
+                    "backgroundColor": "#eee",
+                    "borderColor": "#aaa",
+                    "borderWidth": 1,
+                    "borderRadius": 4,
+                    "position": "outside",
+                    "rich": {
+                        "a": {
+                            "color": "#999",
+                            "lineHeight": 22,
+                            "align": "center"
+                        },
+                        "hr": {
+                            "borderColor": "#aaa",
+                            "width": "100%",
+                            "borderWidth": 0.5,
+                            "height": 0
+                        },
+                        "b": {
+                            "fontSize": 16,
+                            "lineHeight": 33
+                        },
+                        "per": {
+                            "color": "#eee",
+                            "backgroundColor": "#334455",
+                            "padding": [2, 4],
+                            "borderRadius": 2
+                        }
+                    }
+                }
+            },
+            "data": [
+                {
+                    "value": 131.48,
+                    "name": "公路营运载客"
+                },
+                {
+                    "value": 2.97,
+                    "name": "公路营运载货"
+                }
+            ]
+        }
+    ]
+}

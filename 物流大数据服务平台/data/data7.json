@@ -1,0 +1,55 @@
+{
+    "legendData": ["货运量", "铁路货运量", "国家铁路货运量", "地方铁路货运量", "合资铁路货运量", "公路货运量", "水运货运量"],
+    "angleAxisData": ["2012年", "2013年", "2020年", "2021年", "2022年"],
+    "seriesData": [
+        {
+            "name": "货运量",
+            "type": "bar",
+            "stack": "总量",
+            "data": [219130, 198009, 209946, 198024, 210586],
+            "coordinateSystem": "polar"
+        },
+        {
+            "name": "铁路货运量",
+            "type": "bar",
+            "stack": "总量",
+            "data": [21010, 22469, 20619, 17843, 16313],
+            "coordinateSystem": "polar"
+        },
+        {
+            "name": "国家铁路货运量",
+            "type": "bar",
+            "stack": "总量",
+            "data": [17866, 19354, 17589, 17709, 18589],
+            "coordinateSystem": "polar"
+        },
+        {
+            "name": "地方铁路货运量",
+            "type": "bar",
+            "stack": "总量",
+            "data": [3034, 2845, 2712, 2790, 2812],
+            "coordinateSystem": "polar"
+        },
+        {
+            "name": "合资铁路货运量",
+            "type": "bar",
+            "stack": "总量",
+            "data": [111, 271, 318, 327, 349],
+            "coordinateSystem": "polar"
+        },
+        {
+            "name": "公路货运量",
+            "type": "bar",
+            "stack": "总量",
+            "data": [195530, 172492, 185286, 175637, 189822],
+            "coordinateSystem": "polar"
+        },
+        {
+            "name": "水运货运量",
+            "type": "bar",
+            "stack": "总量",
+            "data": [2590, 3048, 4041, 4544, 4451],
+            "coordinateSystem": "polar"
+        }
+    ]
+}

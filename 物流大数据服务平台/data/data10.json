@@ -1,0 +1,323 @@
+{
+    "tooltip": {
+        "trigger": "item",
+        "formatter": "{a} <br/>{b}: {c} ({d}%)"
+    },
+    "legend": {
+        "orient": "vertical",
+        "x": "left",
+        "top": "2%",
+        "left": "1%",
+        "textStyle": {
+            "color": "#fff"
+        },
+        "data": [
+            "国际",
+            "省外",
+            "省内"
+        ]
+    },
+    "color": ["#FF4949", "#FFA74D", "#4BF0FF", "#44AFF0", "#4E82FF", "#584BFF", "#BE4DFF", "#F845F1", "#4BF0FF", "#44AFF0"],
+    "seriesData": [
+        {
+            "name": "业务量(万件)",
+            "type": "pie",
+            "selectedMode": "single",
+            "radius": [0, "15%"],
+            "center": ["28%", "28%"],
+            "label": {
+                "normal": {
+                    "position": "inner"
+                }
+            },
+            "labelLine": {
+                "normal": {
+                    "show": false
+                }
+            },
+            "data": [
+                {
+                    "value": 90392.39,
+                    "name": "2024年业务量(90392.39万件)"
+                }
+            ]
+        },
+        {
+            "name": "业务量(万件)",
+            "type": "pie",
+            "radius": ["20%", "30%"],
+            "center": ["28%", "28%"],
+            "label": {
+                "normal": {
+                    "formatter": "{a|{a}}{abg|}\n{hr|}\n  {b|{b}：}{c}  {per|{d}%}  ",
+                    "backgroundColor": "#eee",
+                    "borderColor": "#aaa",
+                    "borderWidth": 1,
+                    "borderRadius": 4,
+                    "rich": {
+                        "a": {
+                            "color": "#999",
+                            "lineHeight": 22,
+                            "align": "center"
+                        },
+                        "hr": {
+                            "borderColor": "#aaa",
+                            "width": "100%",
+                            "borderWidth": 0.5,
+                            "height": 0
+                        },
+                        "b": {
+                            "fontSize": 16,
+                            "lineHeight": 33
+                        },
+                        "per": {
+                            "color": "#eee",
+                            "backgroundColor": "#334455",
+                            "padding": [2, 4],
+                            "borderRadius": 2
+                        }
+                    }
+                }
+            },
+            "data": [
+                {
+                    "value": 464.43,
+                    "name": "国际"
+                },
+                {
+                    "value": 68575.6,
+                    "name": "省外"
+                },
+                {
+                    "value": 21352.36,
+                    "name": "省内"
+                }
+            ]
+        },
+        {
+            "name": "业务量(万件)",
+            "type": "pie",
+            "selectedMode": "single",
+            "radius": [0, "15%"],
+            "center": ["70%", "28%"],
+            "label": {
+                "normal": {
+                    "position": "inner"
+                }
+            },
+            "labelLine": {
+                "normal": {
+                    "show": false
+                }
+            },
+            "data": [
+                {
+                    "value": 54911.94,
+                    "name": "2023年业务量(54911.94万件)"
+                }
+            ]
+        },
+        {
+            "name": "业务量(万件)",
+            "type": "pie",
+            "radius": ["20%", "30%"],
+            "center": ["70%", "28%"],
+            "label": {
+                "normal": {
+                    "formatter": "{a|{a}}{abg|}\n{hr|}\n  {b|{b}：}{c}  {per|{d}%}  ",
+                    "backgroundColor": "#eee",
+                    "borderColor": "#aaa",
+                    "borderWidth": 1,
+                    "borderRadius": 4,
+                    "rich": {
+                        "a": {
+                            "color": "#999",
+                            "lineHeight": 22,
+                            "align": "center"
+                        },
+                        "hr": {
+                            "borderColor": "#aaa",
+                            "width": "100%",
+                            "borderWidth": 0.5,
+                            "height": 0
+                        },
+                        "b": {
+                            "fontSize": 16,
+                            "lineHeight": 33
+                        },
+                        "per": {
+                            "color": "#eee",
+                            "backgroundColor": "#334455",
+                            "padding": [2, 4],
+                            "borderRadius": 2
+                        }
+                    }
+                }
+            },
+            "data": [
+                {
+                    "value": 278.5,
+                    "name": "国际"
+                },
+                {
+                    "value": 37111.03,
+                    "name": "省外"
+                },
+                {
+                    "value": 17522.41,
+                    "name": "省内"
+                }
+            ]
+        },
+        {
+            "name": "业务量(万件)",
+            "type": "pie",
+            "selectedMode": "single",
+            "radius": [0, "15%"],
+            "center": ["28%", "70%"],
+            "label": {
+                "normal": {
+                    "position": "inner"
+                }
+            },
+            "labelLine": {
+                "normal": {
+                    "show": false
+                }
+            },
+            "data": [
+                {
+                    "value": 34019.15,
+                    "name": "2022年业务量(34019.15万件)"
+                }
+            ]
+        },
+        {
+            "name": "业务量(万件)",
+            "type": "pie",
+            "radius": ["20%", "30%"],
+            "center": ["28%", "70%"],
+            "label": {
+                "normal": {
+                    "formatter": "{a|{a}}{abg|}\n{hr|}\n  {b|{b}：}{c}  {per|{d}%}  ",
+                    "backgroundColor": "#eee",
+                    "borderColor": "#aaa",
+                    "borderWidth": 1,
+                    "borderRadius": 4,
+                    "rich": {
+                        "a": {
+                            "color": "#999",
+                            "lineHeight": 22,
+                            "align": "center"
+                        },
+                        "hr": {
+                            "borderColor": "#aaa",
+                            "width": "100%",
+                            "borderWidth": 0.5,
+                            "height": 0
+                        },
+                        "b": {
+                            "fontSize": 16,
+                            "lineHeight": 33
+                        },
+                        "per": {
+                            "color": "#eee",
+                            "backgroundColor": "#334455",
+                            "padding": [2, 4],
+                            "borderRadius": 2
+                        }
+                    }
+                }
+            },
+            "data": [
+                {
+                    "value": 163.72,
+                    "name": "国际"
+                },
+                {
+                    "value": 26841.29,
+                    "name": "省外"
+                },
+                {
+                    "value": 7014.14,
+                    "name": "省内"
+                }
+            ]
+        },
+        {
+            "name": "业务量(万件)",
+            "type": "pie",
+            "selectedMode": "single",
+            "radius": [0, "15%"],
+            "center": ["70%", "70%"],
+            "label": {
+                "normal": {
+                    "position": "inner"
+                }
+            },
+            "labelLine": {
+                "normal": {
+                    "show": false
+                }
+            },
+            "data": [
+                {
+                    "value": 20755.74,
+                    "name": "2021年业务量(20755.74万件)"
+                }
+            ]
+        },
+        {
+            "name": "业务量(万件)",
+            "type": "pie",
+            "radius": ["20%", "30%"],
+            "center": ["70%", "70%"],
+            "label": {
+                "normal": {
+                    "formatter": "{a|{a}}{abg|}\n{hr|}\n  {b|{b}：}{c}  {per|{d}%}  ",
+                    "backgroundColor": "#eee",
+                    "borderColor": "#aaa",
+                    "borderWidth": 1,
+                    "borderRadius": 4,
+                    "rich": {
+                        "a": {
+                            "color": "#999",
+                            "lineHeight": 22,
+                            "align": "center"
+                        },
+                        "hr": {
+                            "borderColor": "#aaa",
+                            "width": "100%",
+                            "borderWidth": 0.5,
+                            "height": 0
+                        },
+                        "b": {
+                            "fontSize": 16,
+                            "lineHeight": 33
+                        },
+                        "per": {
+                            "color": "#eee",
+                            "backgroundColor": "#334455",
+                            "padding": [2, 4],
+                            "borderRadius": 2
+                        }
+                    }
+                }
+            },
+            "data": [
+                {
+                    "value": 129.65,
+                    "name": "国际"
+                },
+                {
+                    "value": 18072.54,
+                    "name": "省外"
+                },
+                {
+                    "value": 2553.55,
+                    "name": "省内"
+                }
+            ]
+        }
+    ]
+}

@@ -1,0 +1,130 @@
+{
+    "title": {
+        "text": ""
+    },
+    "tooltip": {
+        "trigger": "axis"
+    },
+    "legend": {
+        "data": [
+            "公共交通运营数",
+            "运营线路总长度",
+            "公共交通客运总量"
+        ],
+        "textStyle": {
+            "color": "#fff"
+        },
+        "top": "4%"
+    },
+    "grid": {
+        "left": "3%",
+        "right": "4%",
+        "bottom": "3%",
+        "containLabel": true
+    },
+    "toolbox": {
+        "orient": "vertical",
+        "right": "1%",
+        "top": "2%",
+        "iconStyle": {
+            "color": "#FFEA51",
+            "borderColor": "#FFA74D",
+            "borderWidth": 1
+        },
+        "feature": {
+            "saveAsImage": {},
+            "magicType": {
+                "show": true,
+                "type": [
+                    "line",
+                    "bar",
+                    "stack",
+                    "tiled"
+                ]
+            }
+        }
+    },
+    "xAxis": {
+        "type": "category",
+        "boundaryGap": false,
+        "data": [
+            "2020年",
+            "2021年",
+            "2022年",
+            "2023年",
+            "2024年"
+        ],
+        "splitLine": {
+            "show": false
+        },
+        "axisLine": {
+            "lineStyle": {
+                "color": "#fff"
+            }
+        }
+    },
+    "yAxis": {
+        "name": "万公里",
+        "type": "value",
+        "splitLine": {
+            "show": false
+        },
+        "axisLine": {
+            "lineStyle": {
+                "color": "#fff"
+            }
+        }
+    },
+    "color": [
+        "#FF4949",
+        "#FFA74D",
+        "#FFEA51",
+        "#4BF0FF",
+        "#44AFF0",
+        "#4E82FF",
+        "#584BFF",
+        "#BE4DFF",
+        "#F845F1"
+    ],
+    "series": [
+        {
+            "name": "公共交通运营数",
+            "type": "line",
+            "stack": "总量",
+            "areaStyle": {},
+            "data": [
+                16493,
+                17498,
+                15977,
+                18927,
+                21479
+            ]
+        },
+        {
+            "name": "运营线路总长度",
+            "type": "line",
+            "stack": "总量",
+            "areaStyle": {},
+            "data": [
+                18812,
+                19647,
+                20305,
+                22940,
+                26077
+            ]
+        },
+        {
+            "name": "公共交通客运总量",
+            "type": "line",
+            "stack": "总量",
+            "areaStyle": {},
+            "data": [
+                203954,
+                202727,
+                205342,
+                187208,
+                186048
+            ]
+        }
+    ]
+}
